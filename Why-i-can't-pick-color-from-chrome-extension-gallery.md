@@ -1,0 +1,1 @@
+Because this will be big security issue and Google probibits this. You have to use *pick from webpage* only on non Google chrome extension gallery.
