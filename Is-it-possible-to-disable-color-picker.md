@@ -1,0 +1,1 @@
+Yes, just go to options to Color picker tab and check checkox right of **Completely disable Color picker**
