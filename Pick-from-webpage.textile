@@ -3,3 +3,6 @@ Popup show right after you click on extension icon. On first tab you can see but
 When activated you will see actual color next to your mouse cursor. When you make mouse click or hit 'p' key, color is picked and you can click on Eye Dropper icon again to see results.
 
 Every picked color is saved to colors history and shown in icon badge.
+
+
+!https://chrome.google.com/extensions/img/hmdcmlfkchdmnmnmheododdhjedfccka/1282677076.16/screenshot/8001!
