@@ -1,1 +1,8 @@
-Welcome to the chromeEyeDropper wiki!
+Eye Dropper is extension for Google Chrome and Chromium. It allows you to pick color from any webpage or select in from advanced color picker. It is great tool for web developers.
+
+h2. How to use
+
+ * Pick from webpage
+ * Color Picker
+
+h2. FAQ
