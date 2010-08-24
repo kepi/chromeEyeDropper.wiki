@@ -2,7 +2,7 @@ Eye Dropper is extension for Google Chrome and Chromium. It allows you to pick c
 
 h2. How to use
 
- * Pick from webpage
- * Color Picker
+ * [[Pick from webpage]]
+ * [[Color Picker]]
 
 h2. FAQ
