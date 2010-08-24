@@ -1,0 +1,5 @@
+Just nice Color picker which allows you to pick color from pallete, by HSV value, RGB value, hex code and small set of predefined colors.
+
+Color picker can be completely disabled in options if you use only *Pick from webpage* future.
+
+!https://chrome.google.com/extensions/img/hmdcmlfkchdmnmnmheododdhjedfccka/1282677076.16/screenshot/10001!
