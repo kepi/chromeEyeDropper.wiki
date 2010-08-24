@@ -3,3 +3,5 @@ Just nice Color picker which allows you to pick color from pallete, by HSV value
 Color picker can be completely disabled in options if you use only *Pick from webpage* future.
 
 !https://chrome.google.com/extensions/img/hmdcmlfkchdmnmnmheododdhjedfccka/1282677076.16/screenshot/10001!
+
+Color Picker code thanks to Chris Tillman "jPicker jQuery plugin":http://www.digitalmagicpro.com/jPicker/.
