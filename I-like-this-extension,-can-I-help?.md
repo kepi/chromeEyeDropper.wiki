@@ -1,4 +1,4 @@
-Of course!
+**Of course!**
 
 You can help with bring [[new ideas|I think it should also do this thing...]] or checkout code and start with fixing issues.
 
