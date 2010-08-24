@@ -1,0 +1,34 @@
+h3. 0.1.6 - 24. 8. 2010
+
+   support for picked colors history!
+   option to completely disable color picker and use only web picker
+   UI tweaks, added tabs
+
+h3. 0.1.5 - 6. 6. 2010
+
+   fix inexact color picking
+   warn user if Eye Dropper is just installed and there is need for tab reload
+   allow user to choose if copy picked color with or without #
+   fix black border around dropper on black background
+   new jQuery version
+   new jPicker version
+
+h3. 0.1.4 - 27. 2. 2010
+
+   remove alpha suport (trailing ff issue)
+
+h3. 0.1.3 - 26. 1. 2010
+
+   new jPicker version
+   Fix wrong display of color picker in some browsers
+   Disable file:// because of long time to review from google staff
+
+h3. 0.1.2 - 24. 1. 2010
+
+   Fix issue with breaking ACID3 test
+   Enable file://
+
+h3. 0.1.1 - 6. 1. 2010
+
+   Links are ignored when picking color from webpage
+   New option page and possibility to autocopy picked color from webpage to clipboard 
