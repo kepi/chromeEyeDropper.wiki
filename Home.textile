@@ -3,12 +3,10 @@ Eye Dropper is extension for Google Chrome and Chromium. It allows you to pick c
 Full  [[Changelog]] available.
 
 h2. How to use
-
  * [[Pick from webpage]]
  * [[Color Picker]]
 
 h2. FAQ
-
  * [[Just installed Eye Dropper and pick from webpage doesn't work]]
  * [[Why I can't pick color from chrome extension gallery?]]
  * [[Is it possible to disable color picker?]]
