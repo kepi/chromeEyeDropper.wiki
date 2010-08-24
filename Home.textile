@@ -6,3 +6,7 @@ h2. How to use
  * [[Color Picker]]
 
 h2. FAQ
+
+h2. Changelog
+
+ * [[Changelog]]
