@@ -2,6 +2,7 @@ h3. 0.2 - to be released
 
     * Eye Dropper now works just after install, no reload necessary
     * Friendly message and disabled web pickup button on pages where picking is not possible
+    * Works on image pages
     * Support picking color while resizing window
     * Wait cursor when page updating (i.e. when scrolling). Not perfect yet
     * Support for smooth updates. No page reload should be necessary in future
