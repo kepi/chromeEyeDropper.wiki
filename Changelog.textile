@@ -1,3 +1,8 @@
+h3. 0.2.1 - 11. 9. 2010
+
+   * Quick fix of reload-less extension upgrade
+   * Fix bad link to css on option page
+
 h3. 0.2 - to be released
 
     * Eye Dropper now works just after install, no reload necessary
