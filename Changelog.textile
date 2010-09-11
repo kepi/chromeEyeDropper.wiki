@@ -1,3 +1,19 @@
+h3. 0.2 - to be released
+
+    * Eye Dropper now works just after install, no reload necessary
+    * Friendly message and disabled web pickup button on pages where picking is not possible
+    * Support picking color while resizing window
+    * Wait cursor when page updating (i.e. when scrolling). Not perfect yet
+    * Support for smooth updates. No page reload should be necessary in future
+    * Picking color from Color Picker use colors history know
+    * Smaller memory footprint and better interacting with tabs
+    * Fix popup height problem
+    * Rewrite most of code
+
+h3. 0.1.7 - 24. 8. 2010
+
+    * Fix character encoding issue on about page
+
 h3. 0.1.6 - 24. 8. 2010
 
    * support for picked colors history!
