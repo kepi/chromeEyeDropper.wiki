@@ -1,3 +1,7 @@
+All new changelogs will be available only on http://eye-dropper.kepi.cz/category/changelog/ now.
+
+h2. Old changelogs
+
 h3. 0.2.1 - 11. 9. 2010
 
    * Quick fix of reload-less extension upgrade
