@@ -7,9 +7,13 @@ h2. How to use
  * [[Color Picker]]
 
 h2. FAQ
- * [[Just installed Eye Dropper and pick from webpage doesn't work]]
  * [[Why I can't pick color from chrome extension gallery?]]
  * [[Is it possible to disable color picker?]]
  * [[I found bug, what should I do?]]
  * [[I think it should also do this thing...]]
  * [[I like this extension, can I help?]]
+
+h2. Debugging
+
+ * [[What to do if I'm asked for logs]]
+
