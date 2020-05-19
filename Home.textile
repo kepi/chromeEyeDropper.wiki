@@ -15,5 +15,5 @@ h2. FAQ
 
 h2. Debugging
 
- * [[What to do if I'm asked for logs]]
+ * [[What to do if asked for logs]]
 
