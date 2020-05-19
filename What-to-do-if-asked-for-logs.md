@@ -6,7 +6,7 @@ If there is some problem using Eye Dropper and I'm not able to reproduce the pro
 
 ### Install development version of extension
 
-1. Download development version of extension from release page (one ending with `_dev.zip`).
+1. Download development version of extension from [releases](https://github.com/kepi/chromeEyeDropper/releases) (one ending with `_dev.zip`).
 2. Go to `chrome://extensions` page
   1. Disable current *production* version of *Eye Dropper*
   2. In top right corner enable *Developer mode* (if already not enabled)
